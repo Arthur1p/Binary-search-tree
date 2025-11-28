@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualizador de Árvore Binária</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Visualizador de Árvore Binária</h1>
+            <p class="description">
+                Esta aplicação demonstra visualmente como uma árvore de busca binária funciona.
+                Insira números e observe como eles são organizados na árvore, com nós maiores à direita
+                e menores à esquerda.
+            </p>
+        </header>
+        
+        <div class="controls">
+            <input type="number" id="number-input" placeholder="Digite um número" min="-999" max="999">
+            <button id="insert-btn">Inserir Número</button>
+            <button id="clear-btn">Limpar Árvore</button>
+        </div>
+        
+        <div class="tree-container">
+            <div class="tree" id="tree"></div>
+        </div>
+        
+        <div class="info-panel">
+            <h3>Informações</h3>
+            <p id="insertion-info">Nenhum número inserido ainda.</p>
+        </div>
+        
+        <div class="instructions">
+            <h3>Como usar</h3>
+            <ul>
+                <li>Digite um número no campo de entrada e clique em "Inserir Número"</li>
+                <li>O número será adicionado à árvore seguindo as regras da árvore binária</li>
+                <li>Nós em vermelho mostram o caminho percorrido durante a inserção</li>
+                <li>O novo nó é destacado em verde com uma animação</li>
+                <li>Use "Limpar Árvore" para reiniciar</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
